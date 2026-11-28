@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact North Star Bakery, find our location and hours, or send an inquiry or pre-order request.">
+  <title>Contact and Pre-Orders | North Star Bakery</title>
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="Bakery_c/bakery-logo_c.png" alt="North Star Bakery home" width="167" height="142"></a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact and Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact Us and Pre-Order</h1>
+    <section>
+      <h2>Location</h2>
+      <p>North Star Bakery<br>118 Maple Avenue<br>Northfield</p>
+      <p>We are one block from the Northfield commuter station, with street parking out front.</p>
+      <p>Phone: <a href="tel:+15555550187">555-555-0187</a></p>
+    </section>
+    <section>
+      <h2>Hours of Operation</h2>
+      <ul>
+        <li>Monday: Closed</li>
+        <li>Tuesday to Friday: 6:30 a.m. to 6:00 p.m.</li>
+        <li>Saturday: 7:00 a.m. to 5:00 p.m.</li>
+        <li>Sunday: 7:00 a.m. to 1:00 p.m.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Inquiry and Pre-Order Request</h2>
+      <p>Use this form to pre-order items for pickup or to ask us a question. We'll reply within one business day to confirm. Fields marked with an asterisk (*) are required.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Information</legend>
+          <p>
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" required minlength="2" maxlength="60">
+          </p>
+          <p>
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Request Details</legend>
+          <p>
+            <label for="request-type">Request type *</label>
+            <select id="request-type" name="request-type" required>
+              <option value="">Choose a request type</option>
+              <option value="pre-order">Pre-order for pickup</option>
+              <option value="custom-cake">Custom cake or event order</option>
+              <option value="general-question">General question</option>
+            </select>
+          </p>
+          <p>
+            <label for="pickup-date">Pickup date (for pre-orders)</label>
+            <input type="date" id="pickup-date" name="pickup-date" min="2026-12-01">
+          </p>
+          <p>
+            <label for="item-details">Item details or question *</label>
+            <textarea id="item-details" name="item-details" rows="5" cols="40" required minlength="10" maxlength="500" placeholder="Example: 2 Signature Loaves and 1 dozen chocolate chunk cookies"></textarea>
+          </p>
+          <p>
+            <label for="allergy-notes">Allergy notes, if applicable</label>
+            <textarea id="allergy-notes" name="allergy-notes" rows="3" cols="40" maxlength="300" placeholder="Example: nut allergy, dairy-free"></textarea>
+          </p>
+        </fieldset>
+        <p>
+          <button type="submit">Send Request</button>
+        </p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 North Star Bakery. 118 Maple Avenue, Northfield. Baked fresh for our neighbors every day.</p>
+    <p>Phone: <a href="tel:+15555550187">555-555-0187</a> | Email: <a href="mailto:hello@northstarbakery.example">hello@northstarbakery.example</a></p>
+  </footer>
+</body>
+</html>
