@@ -6,6 +6,7 @@
   <meta name="description" content="Browse North Star Bakery breads, pastries, and cakes with price ranges. Pre-order for in-store pickup.">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,6 +23,26 @@
   <main>
     <h1>Our Products</h1>
     <p>Everything is baked by hand each morning. Prices are listed as ranges. We don't sell online, so <a href="contact.html">send a pre-order request</a> or visit us in person.</p>
+    <section class="wide" id="preorder-builder">
+      <h2>Plan Your Pre-Order</h2>
+      <p>Choose a category, add the items you want, and we'll carry your list over to the pre-order form. Your list is saved on this device, so it's still here when you come back.</p>
+      <div id="filter-buttons" class="filter-buttons" role="group" aria-label="Filter the menu by category"></div>
+      <p id="filter-status" class="filter-status" aria-live="polite"></p>
+      <div class="builder-layout">
+        <ul id="menu-list" class="menu-list"></ul>
+        <div class="preorder-summary">
+          <h3>Your Pre-Order List</h3>
+          <ul id="preorder-items" class="preorder-items"></ul>
+          <p id="preorder-total" class="preorder-total"></p>
+          <p id="preorder-actions" class="preorder-actions" hidden>
+            <a href="contact.html" class="button-link">Send this list with the pre-order form</a>
+            <button type="button" id="clear-list" class="secondary-button">Clear list</button>
+          </p>
+          <p id="list-status" class="visually-hidden" aria-live="polite"></p>
+        </div>
+      </div>
+      <noscript><p>Turn on JavaScript to build a pre-order list, or use the <a href="contact.html">pre-order form</a>.</p></noscript>
+    </section>
     <section class="wide">
       <h2>Breads</h2>
       <img src="Bakery_c/bakery-bread_c.png" alt="Rustic sourdough and country loaves with deep golden, flour-dusted crusts in the bakery display case" width="400" height="400">
